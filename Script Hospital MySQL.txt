@@ -8,8 +8,8 @@ DROP TABLE HOSPITAL;
 DROP TABLE SALA;
 
 CREATE TABLE SALA (
-	HOSPITAL_COD nvarchar(50) NULL,
-	SALA_COD nvarchar(50) NULL,
+	HOSPITAL_COD int NULL,
+	SALA_COD int NULL,
 	NOMBRE nvarchar(50) NULL,
 	NUM_CAMA nvarchar(50) NULL);
 
@@ -18,7 +18,7 @@ CREATE TABLE HOSPITAL (
 	NOMBRE nvarchar(50) NULL,
 	DIRECCION nvarchar(50) NULL,
 	TELEFONO nvarchar(50) NULL,
-	NUM_CAMA nvarchar(50) NULL);
+	NUM_CAMA int NULL);
 
 CREATE TABLE ENFERMO (
 	INSCRIPCION nvarchar(50) NOT NULL PRIMARY KEY,
@@ -61,17 +61,17 @@ CREATE TABLE DEPT
 , DNOMBRE NVARCHAR(150)
 , LOC NVARCHAR(150));
 
-INSERT INTO DEPT VALUES (10, 'CONTABILIDAD MYSQL', 'ELCHE');
-INSERT INTO DEPT VALUES (20, 'INVESTIGACION MYSQL', 'MADRID');
-INSERT INTO DEPT VALUES (30, 'VENTAS MYSQL', 'CADIZ');
-INSERT INTO DEPT VALUES (40, 'PRODUCCION MYSQL', 'MURCIA');
+INSERT INTO DEPT VALUES (10, 'CONTABILIDAD', 'ELCHE');
+INSERT INTO DEPT VALUES (20, 'INVESTIGACION', 'MADRID');
+INSERT INTO DEPT VALUES (30, 'VENTAS', 'CADIZ');
+INSERT INTO DEPT VALUES (40, 'PRODUCCION', 'MURCIA');
 
 
-insert into HOSPITAL values(19,'provincial mysql','o donell 50','964-4264',502);
-insert into HOSPITAL values(18,'general mysql','Atocha s/n','595-3111',987);
-insert into HOSPITAL values(22,'la paz mysql','castellana 1000','923-5411',412);
-insert into HOSPITAL values(45,'san carlos mysql','ciudad universitaria','597-1500',845);
-insert into HOSPITAL values(17,'ruber mysql','juan bravo 49','914027100',217);
+insert into HOSPITAL values(19,'provincial','o donell 50','964-4264',502);
+insert into HOSPITAL values(18,'general','Atocha s/n','595-3111',987);
+insert into HOSPITAL values(22,'la paz','castellana 1000','923-5411',412);
+insert into HOSPITAL values(45,'san carlos','ciudad universitaria','597-1500',845);
+insert into HOSPITAL values(17,'ruber','juan bravo 49','914027100',217);
 
 insert into SALA values(19,3,'cuidados intensivos',21);
 insert into SALA values(19,6,'psiquiatria',67);
@@ -144,6 +144,6 @@ insert into EMP values('7904','ford','EMPLEADO',7907,'1996-04-04',162500,0,20);
 insert into EMP values('7914','gutierrez','ANALISTA',7919,'1986-10-20',258500,50000,20);
 COMMIT;
 SET SQL_SAFE_UPDATES = 0;
-update emp set apellido = 
-concat(apellido, ' MYSQL');
+--update emp set apellido = 
+--concat(apellido, ' MYSQL');
 commit;

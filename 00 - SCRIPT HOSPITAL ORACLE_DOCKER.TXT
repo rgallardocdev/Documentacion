@@ -102,7 +102,7 @@ insert into hospital values(18,'general','Atocha s/n','595-3111',987);
 insert into hospital values(22,'la paz','castellana 1000','923-5411',412);
 insert into hospital values(45,'san carlos','ciudad universitaria','597-1500',845);
 insert into hospital values(17,'ruber','juan bravo 49','914027100',217);
-/
+
 insert into sala values(19,3,'cuidados intensivos',21);
 insert into sala values(19,6,'psiquiatria',67);
 insert into sala values(18,3,'cuidados intensivos',10);
@@ -116,7 +116,7 @@ insert into sala values(45,2,'maternidad',24);
 insert into sala values(17,2,'maternidad',19);
 insert into sala values(17,6,'psiquiatria',20);
 insert into sala values(17,3,'cuidados intensivos',21);
-/
+
 insert into plantilla values(19,6,3754,'diaz b.','ENFERMERO','T',226200);
 insert into plantilla values(19,6,3106,'hernandez j.','ENFERMERO','T',275500);
 insert into plantilla values(18,4,6357,'karplus w.','INTERINO','T',337900);
@@ -131,7 +131,7 @@ insert into plantilla values(17,2,8519,'chuko c.','ENFERMERO','T',252200);
 insert into plantilla values(17,6,8520,'palomo c.','INTERINO','M',219210);
 insert into plantilla values(17,6,8521,'cortes v.','ENFERMERA','N',221200);
 
-/
+
 insert into doctor values(19,435,'Lopez A.','Cardiologia',350000);
 insert into doctor values(18,585,'Miller G.','Ginecologia',250000);
 insert into doctor values(18,982,'Cajal R','Cardiologia',290000);
@@ -142,7 +142,7 @@ insert into doctor values(45,607,'Niqo P.','Pediatria',240000);
 insert into doctor values(45,522,'Adams C.','Neurologia',450000);
 insert into doctor values(17,521,'Nino P.','Neurologia',390000);
 insert into doctor values(17,120,'Curro F.','Urologia',250000);
-/
+
 INSERT INTO ENFERMO VALUES(10995, 'Languia M.', 'Goya 20', TO_DATE('16-05-1956', 'DD-MM-YYYY'), 'M', 280862482);
 INSERT INTO ENFERMO VALUES(18004, 'Serrano V.', 'Alcala 12', TO_DATE('21-05-1960', 'DD-MM-YYYY'), 'F', 284991452);
 INSERT INTO ENFERMO VALUES(14024, 'Fernandez N.', 'Recoletos 5', TO_DATE('23-07-1967', 'DD-MM-YYYY'), 'F', 321790059);
@@ -153,7 +153,7 @@ INSERT INTO ENFERMO VALUES(59076, 'Miller G.', 'Lopez de Hoyos 2', TO_DATE('16-0
 INSERT INTO ENFERMO VALUES(63827, 'Ruiz P.', 'Esquerdo 103', TO_DATE('26-12-1980', 'DD-MM-YYYY'), 'M', 200973253);
 INSERT INTO ENFERMO VALUES(64882, 'Fraser A.', 'Soto 3', TO_DATE('10-07-1980', 'DD-MM-YYYY'), 'F', 285201776);
 INSERT INTO ENFERMO VALUES(74835, 'Benitez E.', 'Argentina 5', TO_DATE('05-10-1956', 'DD-MM-YYYY'), 'M', 154811767);
-/
+
 INSERT INTO OCUPACION VALUES(10995,19,6,1);
 INSERT INTO OCUPACION VALUES(18004,19,3,2);
 INSERT INTO OCUPACION VALUES(14024,19,6,3);
@@ -163,12 +163,12 @@ INSERT INTO OCUPACION VALUES(39217,22,1,1);
 INSERT INTO OCUPACION VALUES(59076,22,6,2);
 INSERT INTO OCUPACION VALUES(63827,22,6,3);
 INSERT INTO OCUPACION VALUES(64882,22,2,1);
-/
+
 insert into dept values(10,'CONTABILIDAD','SEVILLA');
-insert into dept values(20,'INVESTIGACIÓN','MADRID');
+insert into dept values(20,'INVESTIGACION','MADRID');
 insert into dept values(30,'VENTAS','BARCELONA');
-insert into dept values(40,'PRODUCCIÓN','GRANADA');
-/
+insert into dept values(40,'PRODUCCION','GRANADA');
+
 INSERT INTO emp VALUES('7839', 'rey', 'PRESIDENTE', NULL, TO_DATE('17-11-1995', 'DD-MM-YYYY'), 650000, NULL, 10);
 INSERT INTO emp VALUES('7698', 'negro', 'DIRECTOR', 7839, TO_DATE('01-05-1995', 'DD-MM-YYYY'), 370500, 0, 30);
 INSERT INTO emp VALUES('7566', 'jimenez', 'DIRECTOR', 7839, TO_DATE('02-04-1995', 'DD-MM-YYYY'), 386750, 0, 20);
